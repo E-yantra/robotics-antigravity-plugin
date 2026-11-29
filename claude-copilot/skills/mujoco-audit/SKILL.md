@@ -52,7 +52,7 @@ Audit and remediate MuJoCo MJCF asset using mujoco-audit:
 Target(s) & optional notes:
 ```
 
-### Orchestration Rules (Parent vs. Worker Subagent)
+### Orchestration Rules (Parent Conversation vs. Worker Subagent)
 
 1.  **If you are the top-level / parent conversation**:
 

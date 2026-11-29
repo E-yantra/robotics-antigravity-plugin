@@ -2,7 +2,7 @@
 
 Port of Google DeepMind's
 [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)
-(Apache-2.0, version 0.1.12) to the Claude Code / Copilot plugin format. One
+(Apache-2.0, version 0.1.13) to the Claude Code / Copilot plugin format. One
 package serves both: Copilot CLI and VS Code agent plugins read the
 `.claude-plugin/` manifest.
 
@@ -33,7 +33,7 @@ The MuJoCo API skills (`mujoco-python`, `mujoco-studio`, ...) are separate:
 | Antigravity | Here |
 | --- | --- |
 | `plugins/robotics/plugin.json` | `.claude-plugin/plugin.json` (+ `marketplace.json`) |
-| `rules/*.md` (`trigger: model_decision`) | Skills `mujoco-asset-standards`, `mujoco-studio-workflow` (same descriptions drive auto-loading) |
+| `rules/*.md` (`trigger: model_decision`) | Skills `mujoco-asset-standards`, `mujoco-studio-workflow`, `physical-robot-safety` (same descriptions drive auto-loading) |
 | Node sidecar + `sidecar://` aux-pane pill | Removed. `studiod.py` already serves the viewer; skills now use `--open_browser` and link `http://127.0.0.1:<http_port>/` |
 | `invoke_subagent`, `browser` subagent, `run_command`, `read_file`, `search_web`, `IsDaemon`, `BypassSandbox` | Host-neutral wording (subagent, web search, file-read tool, background process) |
 | `<appDataDir>/brain/...` transcript | Host transcript locations for Claude Code / Copilot (share-example) |
